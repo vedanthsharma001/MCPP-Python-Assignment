@@ -2,9 +2,9 @@
 import mymath
 
 print("----- PYTHON MATH MODULE -----")
-print("1. Factorial")
-print("2. Check Prime")
-print("3. Reverse Number")
+print("1. Factorial:")
+print("2. Check Prime:")
+print("3. Reverse Number:")
 print("4. Exit")
 
 while True:
